@@ -1,0 +1,6 @@
+DODACI
+1. Moja slika
+2. Moj najdraži citat
+3. Spotify preview playliste (Spotify sam generisao kod)
+4. Dodatna stranica "Iskustvo"
+5. Vizualni prikaz znanja određenih programskih jezika

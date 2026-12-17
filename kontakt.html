@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body class="kontakt">
+  <header class="navg">
+    <nav class="navigacija">
+      <a href="index.html">Početna</a>
+      <a href="blog.html">Blog</a>
+      <a href="galerija.html">Galerija</a>
+      <a href="iskustvo.html">Iskustvo</a>
+      <a href="kontakt.html" class="nav-link trenutna">Kontakt</a>
+    </nav>
+  </header>
+
+  <main class="kontakt-sadrzaj">
+    <form method="post" class="forma">
+      <fieldset>
+        <legend>Pošalji mi poruku</legend>
+
+        <label for="ime">Ime:</label>
+        <input type="text" id="ime" name="ime" placeholder="Unesi ime" required>
+
+        <label for="prezime">Prezime:</label>
+        <input type="text" id="prezime" name="prezime" placeholder="Unesi prezime" required>
+
+        <label for="poruka">Poruka:</label>
+        <textarea id="poruka" name="poruka" placeholder="Unesi poruku..." rows="5" cols="40"></textarea>
+
+        <label for="mail">E-mail:</label>
+        <input type="email" id="mail" name="mail" placeholder="Unesi e-mail" required>
+
+        <label for="ocjena">Ocjeni stranicu:</label>
+        <input type="number" id="ocjena" name="ocjena" placeholder="Ocjena" min="1" max="5" required>
+
+        <button type="submit" class="posalji">Pošalji</button>
+        <button type="reset" class="obrisi">Obriši</button>
+      </fieldset>
+    </form>
+
+    <iframe
+      class="mapa"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2877.0776264408237!2d18.394691299999995!3d43.85421969999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4758c9226fcbf2c3%3A0xd068ac74a4ee2826!2sPrirodno-matemati%C4%8Dki%20fakultet%20Univerziteta%20u%20Sarajevu!5e0!3m2!1sen!2sba!4v1797171234712!5m2!1sen!2sba"
+      title="Lokacija mog fakulteta"
+      loading="lazy">
+    </iframe>
+  </main>
+
+  <footer>
+    <p>Hvala na čitanju moje stranice!</p>
+    <a href="https://www.instagram.com/ejlap/">Instagram</a>
+    <a href="https://pin.it/2FTPpM8FU">Pinterest</a>
+    <p>Ejla Pašić, 18.12.2026.</p>
+  </footer>
+</body>
+</html>
